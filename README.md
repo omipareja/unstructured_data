@@ -12,13 +12,28 @@ El corpus tiene 6444 tuits. El texto original queda en `data/election_tweets_201
 
 ## Cómo ejecutarlo
 
+El entorno usa **Python 3.12** y [uv](https://docs.astral.sh/uv/).
+
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m nltk.downloader punkt stopwords wordnet
-jupyter notebook taller_1.ipynb
+# Instalar uv si no está en el sistema
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Fijar el intérprete del proyecto
+uv python install 3.12
+uv python pin 3.12
+
+# Crear el entorno e instalar dependencias
+uv venv --python 3.12
+uv pip install -r requirements.txt
+
+# Datos de NLTK que usa el notebook
+uv run python -m nltk.downloader punkt stopwords wordnet
+
+# Abrir el taller
+uv run jupyter notebook taller_1.ipynb
 ```
+
+`uv python pin 3.12` deja un archivo `.python-version`. A partir de ahí, `uv run` usa esa versión.
 
 El modelo de inglés `en_core_web_sm` está en `requirements.txt`. La primera celda carga el corpus con Orange Text; si ese paquete no está instalado, el CSV de `data/` ya tiene los tuits.
 
