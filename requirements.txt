@@ -21,6 +21,7 @@ es_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/es
 executing==2.2.1
 filelock==3.20.0
 fonttools==4.60.1
+funcy==2.1
 fsspec==2025.10.0
 gensim==4.4.0
 huggingface-hub==0.36.0
@@ -43,6 +44,7 @@ murmurhash==1.0.15
 nest-asyncio==1.6.0
 networkx==3.5
 nltk==3.9.2
+numexpr==2.14.2
 numpy==2.3.4
 packaging==25.0
 pandas==2.3.3
@@ -57,6 +59,7 @@ pure_eval==0.2.3
 pydantic==2.12.4
 pydantic_core==2.41.5
 Pygments==2.19.2
+pyLDAvis==3.4.1
 pyparsing==3.2.5
 python-dateutil==2.9.0.post0
 pytz==2025.2
