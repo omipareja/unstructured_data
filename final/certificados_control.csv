@@ -1,0 +1,46 @@
+﻿ID,Archivo original,Fuente del texto,Páginas,Fuente del área de terreno,Anotación del último titular,Alertas
+CERT-001,001,texto,3,,3 de 3,"Sin NUPRE, código catastral en el certificado"
+CERT-002,002,OCR,4,descripción,8 de 9,"Leído con OCR: verificar dígitos, direcciones y nombres | Área de terreno tomada del texto de la descripción | Sin código catastral legible"
+CERT-003,003,OCR,6,,11 de 17234,"Leído con OCR: verificar dígitos, direcciones y nombres | OCR: anotaciones leídas (17) distintas del total del certificado (17234)"
+CERT-004,004,texto,4,descripción,5 de 6,Área de terreno tomada del texto de la descripción
+CERT-005,005,texto,3,,2 de 2,"Sin NUPRE, código catastral en el certificado"
+CERT-006,006,OCR,4,descripción,13 de 13,"Leído con OCR: verificar dígitos, direcciones y nombres | Área de terreno tomada del texto de la descripción | Varios titulares | Sin NUPRE legible"
+CERT-007,007,OCR,3,,2 de 2,"Leído con OCR: verificar dígitos, direcciones y nombres"
+CERT-008,008,OCR,7,,23 de 24,"Leído con OCR: verificar dígitos, direcciones y nombres | Varios titulares"
+CERT-009,009,texto,3,,2 de 2,"Sin NUPRE, código catastral en el certificado"
+CERT-010,010,OCR,3,,3 de 3,"Leído con OCR: verificar dígitos, direcciones y nombres | Código catastral con 19 dígitos (esperado 20 o 30) | Sin NUPRE legible"
+CERT-011,011,OCR,1,,,"Leído con OCR: verificar dígitos, direcciones y nombres | No se identificó titular con marca X | Misma matrícula que CERT-035 (documento distinto) | Sin NUPRE legible"
+CERT-012,012,texto,4,descripción,8 de 9,Área de terreno tomada del texto de la descripción
+CERT-013,013,OCR,5,,5 de ?,"Leído con OCR: verificar dígitos, direcciones y nombres | Sin NUPRE legible"
+CERT-014,014,texto,3,,4 de 6,
+CERT-015,015,OCR,7,descripción,20 de 20,"Leído con OCR: verificar dígitos, direcciones y nombres | Área de terreno tomada del texto de la descripción"
+CERT-016,016,texto,5,descripción,5 de 10,"Área de terreno tomada del texto de la descripción | Inmueble en propiedad horizontal: el área de la descripción puede ser privada, no de terreno"
+CERT-017,017,texto,4,descripción,4 de 7,"Área de terreno tomada del texto de la descripción | Inmueble en propiedad horizontal: el área de la descripción puede ser privada, no de terreno"
+CERT-018,018,texto,5,descripción,13 de 14,Área de terreno tomada del texto de la descripción | Varios titulares | Archivo idéntico a CERT-027
+CERT-019,019,OCR,7,,12 de 12,"Leído con OCR: verificar dígitos, direcciones y nombres | OCR: anotaciones leídas (15) distintas del total del certificado (12)"
+CERT-020,020,texto,3,,2 de 2,"Sin NUPRE, código catastral en el certificado"
+CERT-021,021,texto,5,descripción,12 de 13,Área de terreno tomada del texto de la descripción | Varios titulares
+CERT-022,022,OCR,3,estructurada,3 de ?,"Leído con OCR: verificar dígitos, direcciones y nombres | Sin NUPRE, código catastral legible"
+CERT-023,023,texto,4,descripción,4 de 8,"Área de terreno tomada del texto de la descripción | Inmueble en propiedad horizontal: el área de la descripción puede ser privada, no de terreno"
+CERT-024,024,texto,3,descripción,3 de 3,Área de terreno tomada del texto de la descripción
+CERT-025,025,texto,6,,19 de 19,
+CERT-026,026,OCR,3,,2 de 2,"Leído con OCR: verificar dígitos, direcciones y nombres"
+CERT-027,027,texto,5,descripción,13 de 14,Área de terreno tomada del texto de la descripción | Varios titulares | Archivo idéntico a CERT-018
+CERT-028,028,OCR,6,,3 de 8,"Leído con OCR: verificar dígitos, direcciones y nombres | Varios titulares | OCR: anotaciones leídas (13) distintas del total del certificado (8) | Sin NUPRE, código catastral legible"
+CERT-029,029,texto,4,,7 de 7,
+CERT-030,030,OCR,3,,2 de 2,"Leído con OCR: verificar dígitos, direcciones y nombres"
+CERT-031,031,OCR,4,,10 de 10,"Leído con OCR: verificar dígitos, direcciones y nombres"
+CERT-032,032,texto,3,,3 de 3,"Sin NUPRE, código catastral en el certificado"
+CERT-033,033,OCR,3,descripción,3 de 5,"Leído con OCR: verificar dígitos, direcciones y nombres | Área de terreno tomada del texto de la descripción | Inmueble en propiedad horizontal: el área de la descripción puede ser privada, no de terreno | Varios titulares | Sin NUPRE, código catastral legible"
+CERT-034,034,texto,5,descripción,10 de 10,"Área de terreno tomada del texto de la descripción | Inmueble en propiedad horizontal: el área de la descripción puede ser privada, no de terreno"
+CERT-035,035,texto,5,,14 de 14,Misma matrícula que CERT-011 (documento distinto)
+CERT-036,036,OCR,4,descripción,2 de ?,"Leído con OCR: verificar dígitos, direcciones y nombres | Área de terreno tomada del texto de la descripción | Inmueble en propiedad horizontal: el área de la descripción puede ser privada, no de terreno"
+CERT-037,037,OCR,2,descripción,3 de ?,"Leído con OCR: verificar dígitos, direcciones y nombres | Área de terreno tomada del texto de la descripción | Sin NUPRE, código catastral legible"
+CERT-038,038,OCR,10,,18 de 18,"Leído con OCR: verificar dígitos, direcciones y nombres | OCR: anotaciones leídas (32) distintas del total del certificado (18) | Sin NUPRE legible"
+CERT-039,039,texto,4,,7 de 7,
+CERT-040,040,OCR,3,,2 de 2,"Leído con OCR: verificar dígitos, direcciones y nombres"
+CERT-041,041,texto,3,,2 de 2,"Sin NUPRE, código catastral en el certificado"
+CERT-042,042,texto,5,estructurada,12 de 12,
+CERT-043,043,OCR,6,,19 de 19,"Leído con OCR: verificar dígitos, direcciones y nombres | Sin NUPRE legible"
+CERT-044,044,texto,4,,11 de 11,"Varios titulares | Sin NUPRE, código catastral en el certificado"
+CERT-045,045,texto,6,descripción,14 de 16,Área de terreno tomada del texto de la descripción
